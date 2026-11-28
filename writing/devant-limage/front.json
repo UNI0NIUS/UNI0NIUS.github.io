@@ -32,6 +32,33 @@
       "units": 79
     },
     {
+      "id": "epub-cover",
+      "page": "I",
+      "canonical_kind": "image",
+      "source_ids": [
+        "epub-cover"
+      ],
+      "zh": [
+        "法文 EPUB 封面"
+      ],
+      "en": [
+        "Couverture de l’édition EPUB"
+      ],
+      "type": "figure",
+      "src": "/writing/devant-limage/assets/epub-cover.jpeg",
+      "imageWidth": 600,
+      "imageHeight": 977,
+      "sharedFigure": true,
+      "parallelFigureCaption": [
+        "Couverture de l’édition EPUB",
+        {
+          "type": "break"
+        },
+        "法文 EPUB 封面"
+      ],
+      "units": 4
+    },
+    {
       "id": "front-u001",
       "page": "II",
       "canonical_kind": "paragraph",
