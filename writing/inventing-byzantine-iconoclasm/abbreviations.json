@@ -1,0 +1,63 @@
+{
+  "id": "abbreviations",
+  "title": "缩略语",
+  "originalTitle": "Abbreviations",
+  "outline": [],
+  "sourceLanguage": "en",
+  "sourceLanguageLabel": "English",
+  "body": [
+    {
+      "id": "abbr-e01",
+      "canonical_kind": "abbreviation",
+      "page": "x",
+      "type": "paragraph",
+      "zh": [
+        "Mansi ＝《圣公会议文献大全》（",
+        {
+          "type": "em",
+          "children": [
+            "Sacrorum Conciliorum Nova et Amplissima Collectio"
+          ]
+        },
+        "），J. D. 曼西（J. D. Mansi）编（佛罗伦萨，1759年起）。"
+      ],
+      "en": [
+        "Mansi = ",
+        {
+          "type": "em",
+          "children": [
+            "Sacrorum Conciliorum Nova et Amplissima Collectio"
+          ]
+        },
+        ", ed. J.D. Mansi (Florence, 1759ff.)."
+      ]
+    },
+    {
+      "id": "abbr-e02",
+      "canonical_kind": "abbreviation",
+      "page": "x",
+      "type": "paragraph",
+      "zh": [
+        "PG ＝《教父文集：希腊—拉丁系列》（",
+        {
+          "type": "em",
+          "children": [
+            "Patrologiae Cursus Completus"
+          ]
+        },
+        ", series Graeco-Latina），J.-P. 米涅（J.-P. Migne）编（巴黎，1857–1866，1880–1903）。"
+      ],
+      "en": [
+        "PG = ",
+        {
+          "type": "em",
+          "children": [
+            "Patrologiae Cursus Completus"
+          ]
+        },
+        ", series Graeco-Latina, ed. J.-P. Migne (Paris, 1857-1866, 1880-1903)."
+      ]
+    }
+  ],
+  "notes": {}
+}

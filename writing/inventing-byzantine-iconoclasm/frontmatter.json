@@ -1,0 +1,236 @@
+{
+  "id": "frontmatter",
+  "title": "底本出版信息",
+  "originalTitle": "Original publication information",
+  "outline": [],
+  "sourceLanguage": "en",
+  "sourceLanguageLabel": "English",
+  "body": [
+    {
+      "id": "cover",
+      "canonical_kind": "cover",
+      "page": "",
+      "type": "figure",
+      "zh": [
+        "原书封面",
+        {
+          "type": "linebreak"
+        },
+        {
+          "type": "linebreak"
+        },
+        "据 Bristol Classical Press, 2012 · ISBN 978-1-85399-750-1 翻译校订。页码沿用原书。底本保留四幅地图和全部26条图注，编号插图仅见图12、图25。校注与中文图例由本版增补。翻译与校订使用了 AI 辅助，原著及图像权利归原权利人。"
+      ],
+      "en": [
+        "Original cover",
+        {
+          "type": "linebreak"
+        },
+        {
+          "type": "linebreak"
+        },
+        "This reading edition follows the 2012 Bristol Classical Press edition and retains its page references. The supplied copy contains four maps and all 26 figure captions, but only figures 12 and 25 are present as illustrations. The editorial notes and Chinese keys have been added for this edition. Translation and revision used AI assistance. Rights in the text and images remain with their respective owners."
+      ],
+      "src": "/writing/inventing-byzantine-iconoclasm/assets/cover.jpg",
+      "imageWidth": 333,
+      "imageHeight": 500,
+      "linkImage": true,
+      "sharedFigure": true,
+      "parallelFigureCaption": [
+        "原书封面",
+        {
+          "type": "linebreak"
+        },
+        "Original cover",
+        {
+          "type": "linebreak"
+        },
+        {
+          "type": "linebreak"
+        },
+        "据 Bristol Classical Press, 2012 · ISBN 978-1-85399-750-1 翻译校订。页码沿用原书。底本保留四幅地图和全部26条图注，编号插图仅见图12、图25。校注与中文图例由本版增补。翻译与校订使用了 AI 辅助，原著及图像权利归原权利人。",
+        {
+          "type": "linebreak"
+        },
+        "This reading edition follows the 2012 Bristol Classical Press edition and retains its page references. The supplied copy contains four maps and all 26 figure captions, but only figures 12 and 25 are present as illustrations. The editorial notes and Chinese keys have been added for this edition. Translation and revision used AI assistance. Rights in the text and images remain with their respective owners."
+      ]
+    },
+    {
+      "id": "fm-title",
+      "canonical_kind": "metadata",
+      "page": "",
+      "type": "paragraph",
+      "zh": [
+        "《发明拜占庭“圣像破坏运动”》（Inventing Byzantine Iconoclasm）"
+      ],
+      "en": [
+        "Inventing Byzantine Iconoclasm"
+      ]
+    },
+    {
+      "id": "fm-series",
+      "canonical_kind": "metadata",
+      "page": "",
+      "type": "paragraph",
+      "zh": [
+        "中世纪早期史研究（STUDIES IN EARLY MEDIEVAL HISTORY）",
+        {
+          "type": "linebreak"
+        },
+        "《发明拜占庭“圣像破坏运动”》（Inventing Byzantine Iconoclasm）",
+        {
+          "type": "linebreak"
+        },
+        "莱斯莉·布鲁贝克（Leslie Brubaker）",
+        {
+          "type": "linebreak"
+        },
+        "布里斯托尔古典出版社（Bristol Classical Press）"
+      ],
+      "en": [
+        "STUDIES IN EARLY MEDIEVAL HISTORY",
+        {
+          "type": "linebreak"
+        },
+        "Inventing Byzantine",
+        {
+          "type": "linebreak"
+        },
+        "Iconoclasm",
+        {
+          "type": "linebreak"
+        },
+        "Leslie Brubaker",
+        {
+          "type": "linebreak"
+        },
+        "Bristol Classical Press"
+      ]
+    },
+    {
+      "id": "imprint",
+      "canonical_kind": "imprint",
+      "page": "",
+      "type": "figure",
+      "zh": [
+        "布里斯托尔古典出版社"
+      ],
+      "en": [
+        "Bristol Classical Press"
+      ],
+      "src": "/writing/inventing-byzantine-iconoclasm/assets/imprint.png",
+      "imageWidth": 86,
+      "imageHeight": 86,
+      "linkImage": true,
+      "sharedFigure": true,
+      "parallelFigureCaption": [
+        "布里斯托尔古典出版社",
+        {
+          "type": "linebreak"
+        },
+        "Bristol Classical Press"
+      ]
+    },
+    {
+      "id": "fm-copyright",
+      "canonical_kind": "metadata",
+      "page": "",
+      "type": "paragraph",
+      "zh": [
+        "2012年由布里斯托尔古典出版社（Bristol Classical Press，Bloomsbury Academic 旗下出版社）首次出版，Bloomsbury Publishing Plc，地址：50 Bedford Square, London WC1B 3DP, UK。",
+        {
+          "type": "linebreak"
+        },
+        "版权 © 2012 Leslie Brubaker。保留所有权利。未经出版者事先许可，不得以任何形式或任何手段（电子、机械、影印、录音或其他方式）复制、存储于检索系统或传播本书的任何部分。",
+        {
+          "type": "linebreak"
+        },
+        "本书的 CIP 编目记录可向大英图书馆与美国国会图书馆查询。",
+        {
+          "type": "linebreak"
+        },
+        "ISBN 978-1-85399-750-1。",
+        {
+          "type": "linebreak"
+        },
+        "排版：Ray Davies。在英国印刷装订。www.bloomsburyacademic.com"
+      ],
+      "en": [
+        "First published in 2012 by",
+        {
+          "type": "linebreak"
+        },
+        "Bristol Classical Press",
+        {
+          "type": "linebreak"
+        },
+        "an imprint of",
+        {
+          "type": "linebreak"
+        },
+        "Bloomsbury Academic",
+        {
+          "type": "linebreak"
+        },
+        "Bloomsbury Publishing Plc",
+        {
+          "type": "linebreak"
+        },
+        "50 Bedford Square",
+        {
+          "type": "linebreak"
+        },
+        "London WC1B 3DP, UK",
+        {
+          "type": "linebreak"
+        },
+        "Copyright © 2012 by Leslie Brubaker",
+        {
+          "type": "linebreak"
+        },
+        "All rights reserved. No part of this publication",
+        {
+          "type": "linebreak"
+        },
+        "may be reproduced, stored in a retrieval system, or",
+        {
+          "type": "linebreak"
+        },
+        "transmitted, in any form or by any means, electronic,",
+        {
+          "type": "linebreak"
+        },
+        "mechanical, photocopying, recording or otherwise,",
+        {
+          "type": "linebreak"
+        },
+        "without the prior permission of the publisher.",
+        {
+          "type": "linebreak"
+        },
+        "CIP records for this book are available from the",
+        {
+          "type": "linebreak"
+        },
+        "British Library and the Library of Congress",
+        {
+          "type": "linebreak"
+        },
+        "ISBN 978-1-85399-750-1",
+        {
+          "type": "linebreak"
+        },
+        "Typeset by Ray Davies",
+        {
+          "type": "linebreak"
+        },
+        "Printed and bound in Great Britain",
+        {
+          "type": "linebreak"
+        },
+        "www.bloomsburyacademic.com"
+      ]
+    }
+  ],
+  "notes": {}
+}
